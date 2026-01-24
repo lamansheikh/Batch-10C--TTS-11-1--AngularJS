@@ -1,21 +1,25 @@
+
+import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-deals',
-  imports: [],
+   standalone: true,
+  imports: [CommonModule, FormsModule],
   templateUrl: './deals.html',
   styleUrl: './deals.css',
 })
 export class Deals {
 
-text : string = ""
+searchText : string = ''
 
 deals = [
 
     {
       id : 1,
       image : "https://www.kfcpakistan.com/images/fccb1390-51f5-11f0-a06d-7b4baa759cfb-13-min_variant_0-2025-06-25185539.png",
-      title : "Hot Wings Bucket",
+      title : "Max Wings Bucket",
       description: "10 Pcs of our Signature Hot & Crispy Wings",
       price: "750"
     },
@@ -81,6 +85,16 @@ deals = [
 ]
 
 
+get filteredCard(){
+if(!this.searchText) return this.deals;
+    const txt = this.searchText.toLowerCase()
+
+    return this.deals.filter( abc => 
+      (abc.title || '').toLowerCase().includes(txt) ||
+      (abc.description || '').toLowerCase().includes(txt)
+    )
+
+}
 
 
 }

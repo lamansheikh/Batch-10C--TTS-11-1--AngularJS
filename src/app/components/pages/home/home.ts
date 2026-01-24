@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
-import { Header } from '../../header/header';
-import { Footer } from '../../footer/footer';
+
 import { Deals } from '../deals/deals';
 
 @Component({
   selector: 'app-home',
-  imports: [Header, Footer, Deals],
+   standalone: true,
+  imports: [Deals],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
