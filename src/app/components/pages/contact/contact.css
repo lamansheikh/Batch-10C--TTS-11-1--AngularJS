@@ -1,0 +1,71 @@
+.feedback-section {
+    padding: 80px 0;
+}
+
+.section-card {
+    background: #f3f3f394;
+    border-radius: 15px;
+    padding: 30px;
+    animation: fadeUp 1s ease;
+    box-shadow: 0 0 30px rgba(122, 0, 0, 0.3);
+}
+
+/* ===== FORM ===== */
+.form-control {
+    background: transparent;
+    border: 1px solid rgb(122, 0, 0);
+    color: #fff;
+}
+
+.form-control:focus {
+    background: transparent;
+    color: #fff;
+    border-color: red;
+    box-shadow: 0 0 10px red;
+}
+
+.btn-custom {
+    background: rgb(122, 0, 0);
+    color: #fff;
+    border: none;
+    transition: 0.4s;
+}
+
+.btn-custom:hover {
+    background: red;
+    box-shadow: 0 0 15px red;
+}
+
+/* ===== MAP ===== */
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    border-radius: 15px;
+    filter: grayscale(40%) contrast(120%);
+}
+
+/* ===== SOCIAL ICONS ===== */
+.social-icons a {
+    color: #fff;
+    margin-right: 15px;
+    font-size: 22px;
+    transition: 0.4s;
+}
+
+.social-icons a:hover {
+    color: red;
+    transform: translateY(-5px);
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

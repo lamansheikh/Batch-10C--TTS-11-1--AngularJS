@@ -1,0 +1,13 @@
+.divider:after,
+.divider:before {
+content: "";
+flex: 1;
+height: 1px;
+background: #eee;
+}
+
+.forget{
+    background-color: lightgray;
+    padding: 10px;
+    border-radius: 10px;
+}
